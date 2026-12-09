@@ -1,0 +1,230 @@
+{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 PH\u194?N T\u205?CH V\u192? THI\u7870?T K\u7870? \u8211- CELLPHONES PRE-ORDER CLI\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 1. M\u7909?c ti\u234?u\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 X\u226?y d\u7921?ng ch\u432?\u417?ng tr\u236?nh qu\u7843?n l\u253? kh\u225?ch \u273?\u7863?t c\u7885?c \u273?i\u7879?n tho\u7841?i b\u7857?ng danh s\u225?ch li\u234?n k\u7871?t \u273?\u417?n. M\u7895?i kh\u225?ch \u273?\u432?\u7907?c l\u432?u trong m\u7897?t {\f1 Node}; m\u7895?i node c\u243? d\u7919? li\u7879?u {\f1 value} v\u224? con tr\u7887? {\f1 next}. {\f1 head} tr\u7887? \u273?\u7871?n node \u273?\u7847?u ti\u234?n, {\f1 tail} tr\u7887? \u273?\u7871?n node cu\u7889?i c\u249?ng.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 V\u7883? tr\u237? ng\u432?\u7901?i d\u249?ng nh\u7853?p b\u7855?t \u273?\u7847?u t\u7915? 1, c\u242?n ch\u7881? s\u7889? d\u249?ng b\u234?n trong danh s\u225?ch b\u7855?t \u273?\u7847?u t\u7915? 0. Danh s\u225?ch m\u7851?u g\u7891?m KH101 \u273?\u7871?n KH105.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 2. C\u7845?u tr\u250?c d\u7919? li\u7879?u\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\f1 Node(value, next)}: l\u432?u m\u227? kh\u225?ch v\u224? \u273?\u7883?a ch\u7881? node ti\u7871?p theo.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\f1 PreorderList.head}: node \u273?\u7847?u danh s\u225?ch; b\u7857?ng {\f1 None} khi danh s\u225?ch r\u7895?ng.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\f1 PreorderList.tail}: node cu\u7889?i danh s\u225?ch; b\u7857?ng {\f1 None} khi danh s\u225?ch r\u7895?ng.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab V\u7899?i danh s\u225?ch kh\u244?ng r\u7895?ng, {\f1 tail.next} lu\u244?n b\u7857?ng {\f1 None}.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Kh\u244?ng d\u249?ng list Python \u273?\u7875? l\u432?u danh s\u225?ch kh\u225?ch. C\u225?c thao t\u225?c th\u234?m, l\u7845?y, ch\u232?n v\u224? x\u243?a \u273?\u7873?u \u273?i theo con tr\u7887? {\f1 next}.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 3. Ph\u226?n t\u237?ch Input / Output\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 3.1. Xem danh s\u225?ch\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Input:} l\u7921?a ch\u7885?n menu ph\u7909? (1 ho\u7863?c 2). N\u7871?u ch\u7885?n trang th\u236? nh\u7853?p v\u7883? tr\u237? b\u7855?t \u273?\u7847?u.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Output:} - Ch\u7885?n 1: in chu\u7895?i t\u7915? {\f1 to_text()} v\u224? {\f1 T\u7893?ng: <n> kh\u225?ch}. - Ch\u7885?n 2: in t\u7889?i \u273?a 3 kh\u225?ch, m\u7895?i d\u242?ng c\u243? v\u7883? tr\u237? v\u224? m\u227? kh\u225?ch. - Trang cu\u7889?i c\u243? th\u7875? \u237?t h\u417?n 3 kh\u225?ch. V\u237? d\u7909? danh s\u225?ch 5 kh\u225?ch, b\u7855?t \u273?\u7847?u v\u7883? tr\u237? 4 th\u236? ch\u7881? in v\u7883? tr\u237? 4 v\u224? 5.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Tr\u432?\u7901?ng h\u7907?p sai:} menu ph\u7909? kh\u225?c 1 ho\u7863?c 2 in {\f1 L\u7921?a ch\u7885?n kh\u244?ng h\u7907?p l\u7879?.}. V\u7883? tr\u237? trang kh\u244?ng ph\u7843?i s\u7889? nguy\u234?n in {\f1 L\u7895?i: V\u7883? tr\u237? ph\u7843?i l\u224? s\u7889? nguy\u234?n}. V\u7883? tr\u237? ngo\u224?i ph\u7841?m vi in gi\u7899?i h\u7841?n theo s\u7889? kh\u225?ch hi\u7879?n t\u7841?i.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 3.2. Kh\u225?ch \u273?\u7863?t c\u7885?c\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Input:} m\u227? kh\u225?ch.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b X\u7917? l\u253?:} chu\u7849?n h\u243?a m\u227? b\u7857?ng c\u225?ch b\u7887? kho\u7843?ng tr\u7855?ng hai \u273?\u7847?u v\u224? chuy\u7875?n th\u224?nh ch\u7919? hoa; ki\u7875?m tra \u273?\u250?ng d\u7841?ng {\f1 KH} c\u7897?ng 3 ch\u7919? s\u7889?; ki\u7875?m tra tr\u249?ng; th\u234?m node v\u224?o cu\u7889?i b\u7857?ng {\f1 tail}.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Output:} {\f1 \u272?\u227? nh\u7853?n c\u7885?c c\u7911?a <m\u227?>, v\u7883? tr\u237? <v\u7883? tr\u237?>.}\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Tr\u432?\u7901?ng h\u7907?p sai:} m\u227? sai d\u7841?ng in {\f1 L\u7895?i: M\u227? kh\u225?ch ph\u7843?i c\u243? d\u7841?ng KH v\u224? 3 ch\u7919? s\u7889?}; m\u227? \u273?\u227? t\u7891?n t\u7841?i in {\f1 L\u7895?i: Kh\u225?ch <m\u227?> \u273?\u227? c\u243? trong danh s\u225?ch}. Kh\u244?ng thay \u273?\u7893?i danh s\u225?ch khi c\u243? l\u7895?i.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 3.3. Ch\u232?n kh\u225?ch \u432?u ti\u234?n\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Input:} m\u227? kh\u225?ch v\u224? v\u7883? tr\u237? t\u7915? 1 \u273?\u7871?n n + 1.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b X\u7917? l\u253?:} ki\u7875?m tra m\u227? tr\u432?\u7899?c, sau \u273?\u243? ki\u7875?m tra v\u7883? tr\u237?; chuy\u7875?n v\u7883? tr\u237? ng\u432?\u7901?i d\u249?ng th\u224?nh ch\u7881? s\u7889? {\f1 position - 1}; g\u7885?i {\f1 insert_at}.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Output:} {\f1 \u272?\u227? ch\u232?n <m\u227?> v\u224?o v\u7883? tr\u237? <v\u7883? tr\u237?>.}\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Tr\u432?\u7901?ng h\u7907?p sai:} m\u227? sai ho\u7863?c tr\u249?ng \u273?\u432?\u7907?c b\u225?o tr\u432?\u7899?c l\u7895?i v\u7883? tr\u237?. V\u7883? tr\u237? kh\u244?ng ph\u7843?i s\u7889? nguy\u234?n in {\f1 L\u7895?i: V\u7883? tr\u237? ph\u7843?i l\u224? s\u7889? nguy\u234?n}. V\u7883? tr\u237? ngo\u224?i gi\u7899?i h\u7841?n in {\f1 L\u7895?i: V\u7883? tr\u237? ph\u7843?i t\u7915? 1 \u273?\u7871?n <n+1>}.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 3.4. H\u7911?y su\u7845?t theo v\u7883? tr\u237?\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Input:} v\u7883? tr\u237? c\u7847?n h\u7911?y, t\u7915? 1 \u273?\u7871?n n.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b X\u7917? l\u253?:} n\u7871?u danh s\u225?ch r\u7895?ng b\u225?o l\u7895?i; n\u7871?u kh\u244?ng, ki\u7875?m tra v\u7883? tr\u237? r\u7891?i g\u7885?i {\f1 remove_at(position - 1)}.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Output:} {\f1 \u272?\u227? h\u7911?y su\u7845?t c\u7911?a <m\u227?> (v\u7883? tr\u237? <v\u7883? tr\u237?>).}\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Tr\u432?\u7901?ng h\u7907?p sai:} danh s\u225?ch r\u7895?ng in {\f1 L\u7895?i: Danh s\u225?ch \u273?\u7863?t c\u7885?c \u273?ang tr\u7889?ng}. V\u7883? tr\u237? sai \u273?\u432?\u7907?c b\u225?o b\u7857?ng th\u244?ng b\u225?o s\u7889? nguy\u234?n ho\u7863?c gi\u7899?i h\u7841?n hi\u7879?n t\u7841?i.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 3.5. Tho\u225?t\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Input:} l\u7921?a ch\u7885?n 5.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\b Output:} {\f1 \u272?\u227? l\u432?u danh s\u225?ch \u273?\u7863?t c\u7885?c. T\u7841?m bi\u7879?t!} v\u224? k\u7871?t th\u250?c v\u242?ng l\u7863?p menu.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 3.6. Menu ch\u237?nh sai\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 N\u7871?u l\u7921?a ch\u7885?n kh\u244?ng thu\u7897?c 1 \u273?\u7871?n 5, in {\f1 L\u7921?a ch\u7885?n kh\u244?ng h\u7907?p l\u7879?, vui l\u242?ng nh\u7853?p s\u7889? t\u7915? 1 \u273?\u7871?n 5.} r\u7891?i hi\u7875?n th\u7883? l\u7841?i menu. Ch\u432?\u417?ng tr\u236?nh kh\u244?ng k\u7871?t th\u250?c v\u236? d\u7919? li\u7879?u nh\u7853?p sai.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 4. Lu\u7891?ng ch\u432?\u417?ng tr\u236?nh\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 1.\tx360\tab T\u7841?o danh s\u225?ch m\u7851?u b\u7857?ng {\f1 make_list()}.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 2.\tx360\tab Hi\u7875?n th\u7883? menu ch\u237?nh trong v\u242?ng l\u7863?p.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 3.\tx360\tab \u272?\u7885?c l\u7921?a ch\u7885?n:\sa180\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab 1: hi\u7879?n menu ph\u7909? xem to\u224?n b\u7897? ho\u7863?c m\u7897?t trang.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab 2: nh\u7853?p m\u227? kh\u225?ch v\u224? g\u7885?i {\f1 deposit}.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab 3: nh\u7853?p m\u227?, nh\u7853?p v\u7883? tr\u237? v\u224? g\u7885?i {\f1 prioritize}.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab 4: nh\u7853?p v\u7883? tr\u237? v\u224? g\u7885?i {\f1 cancel_at}.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab 5: in l\u7901?i ch\u224?o t\u7841?m bi\u7879?t v\u224? k\u7871?t th\u250?c.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Kh\u225?c: in th\u244?ng b\u225?o l\u7921?a ch\u7885?n kh\u244?ng h\u7907?p l\u7879?.\sa180\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 4.\tx360\tab M\u7895?i thao t\u225?c nghi\u7879?p v\u7909? \u273?\u432?\u7907?c \u273?\u7863?t trong {\f1 try/except ValueError}; l\u7895?i ch\u7881? in th\u244?ng b\u225?o, sau \u273?\u243? quay l\u7841?i menu.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 5. S\u417? \u273?\u7891? con tr\u7887?\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 K\u253? hi\u7879?u {\f1 [A]} l\u224? node ch\u7913?a A; {\f1 ->} l\u224? con tr\u7887? {\f1 next}.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 5.1. Ch\u232?n v\u224?o v\u7883? tr\u237? 1\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Tr\u432?\u7899?c:\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \f1 head\line
+ |\line
+ v\line
+[A] -> [B] -> [C] -> None\line
+                 ^\line
+                 |\line
+                tail\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Th\u7921?c hi\u7879?n: - {\f1 new_node.next = head}: node m\u7899?i tr\u7887? \u273?\u7871?n node A. - {\f1 head = new_node}: head chuy\u7875?n sang node m\u7899?i. - Tail kh\u244?ng \u273?\u7893?i, tr\u7915? tr\u432?\u7901?ng h\u7907?p danh s\u225?ch ban \u273?\u7847?u r\u7895?ng; khi r\u7895?ng, node m\u7899?i \u273?\u7891?ng th\u7901?i l\u224? head v\u224? tail.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Sau khi ch\u232?n X:\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \f1 head\line
+ |\line
+ v\line
+[X] -> [A] -> [B] -> [C] -> None\line
+                         ^\line
+                         |\line
+                        tail\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 5.2. Ch\u232?n v\u224?o gi\u7919?a (v\u237? d\u7909? ch\u232?n X sau A)\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Tr\u432?\u7899?c:\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \f1 head\line
+ |\line
+ v\line
+[A] -> [B] -> [C] -> None\line
+                 ^\line
+                 |\line
+                tail\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Th\u7921?c hi\u7879?n: - T\u236?m node \u273?\u7913?ng tr\u432?\u7899?c v\u7883? tr\u237? ch\u232?n, \u7903? \u273?\u226?y l\u224? A. - {\f1 new_node.next = A.next}: X tr\u7887? \u273?\u7871?n B. - {\f1 A.next = new_node}: A tr\u7887? \u273?\u7871?n X. - Head v\u224? tail kh\u244?ng \u273?\u7893?i.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Sau:\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \f1 [A] -> [X] -> [B] -> [C] -> None\line
+                         ^\line
+                         |\line
+                        tail\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 5.3. Ch\u232?n v\u224?o v\u7883? tr\u237? n + 1 (cu\u7889?i danh s\u225?ch)\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Tr\u432?\u7899?c:\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \f1 head\line
+ |\line
+ v\line
+[A] -> [B] -> [C] -> None\line
+                 ^\line
+                 |\line
+                tail\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Th\u7921?c hi\u7879?n: - {\f1 new_node.next = tail.next} (b\u7857?ng {\f1 None}). - {\f1 tail.next = new_node}. - {\f1 tail = new_node}.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Sau:\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \f1 [A] -> [B] -> [C] -> [X] -> None\line
+                         ^\line
+                         |\line
+                        tail\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 5.4. H\u7911?y v\u7883? tr\u237? n (node cu\u7889?i)\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Tr\u432?\u7899?c:\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \f1 head\line
+ |\line
+ v\line
+[A] -> [B] -> [C] -> [D] -> None\line
+                         ^\line
+                         |\line
+                        tail\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Th\u7921?c hi\u7879?n: - T\u236?m node \u273?\u7913?ng tr\u432?\u7899?c node c\u7847?n x\u243?a, \u7903? \u273?\u226?y l\u224? C. - L\u432?u node D \u273?\u7875? l\u7845?y m\u227? kh\u225?ch tr\u7843? v\u7873?. - {\f1 C.next = D.next} (b\u7857?ng {\f1 None}). - {\f1 tail = C}.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Sau:\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \f1 head\line
+ |\line
+ v\line
+[A] -> [B] -> [C] -> None\line
+                 ^\line
+                 |\line
+                tail\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 N\u7871?u x\u243?a node \u273?\u7847?u, c\u7853?p nh\u7853?t {\f1 head = head.next}. N\u7871?u x\u243?a node duy nh\u7845?t, sau khi c\u7853?p nh\u7853?t head ph\u7843?i \u273?\u7863?t c\u7843? {\f1 head} v\u224? {\f1 tail} v\u7873? {\f1 None}.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 6. S\u7889? node ph\u7843?i \u273?i qua v\u224? \u273?\u7897? ph\u7913?c t\u7841?p\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 G\u7885?i n l\u224? s\u7889? node hi\u7879?n t\u7841?i, k l\u224? v\u7883? tr\u237? ng\u432?\u7901?i d\u249?ng nh\u7853?p (\u273?\u7871?m t\u7915? 1).\par}
+{
+\trowd \trgaph120
+\clbrdrb\brdrs\cellx2356\clbrdrb\brdrs\cellx5497\clbrdrb\brdrs\cellx8638
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Thao t\u225?c\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 S\u7889? node c\u7847?n \u273?i qua\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 Big-O\par}
+\cell}
+}
+\intbl\row}
+{
+\trowd \trgaph120
+\cellx2356\cellx5497\cellx8638
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 {\f1 get(index)}\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 T\u7889?i \u273?a index + 1 node\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 O(n)\par}
+\cell}
+}
+\intbl\row}
+{
+\trowd \trgaph120
+\cellx2356\cellx5497\cellx8638
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 {\f1 insert_at(k)}\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 T\u7889?i \u273?a k - 1 node \u273?\u7875? \u273?\u7871?n node tr\u432?\u7899?c v\u7883? tr\u237? ch\u232?n; ch\u232?n \u273?\u7847?u kh\u244?ng c\u7847?n duy\u7879?t\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 O(n)\par}
+\cell}
+}
+\intbl\row}
+{
+\trowd \trgaph120
+\cellx2356\cellx5497\cellx8638
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 {\f1 remove_at(k)}\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 T\u7889?i \u273?a k - 1 node \u273?\u7875? \u273?\u7871?n node tr\u432?\u7899?c node b\u7883? x\u243?a; x\u243?a \u273?\u7847?u kh\u244?ng c\u7847?n duy\u7879?t\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 O(n)\par}
+\cell}
+}
+\intbl\row}
+{
+\trowd \trgaph120
+\cellx2356\cellx5497\cellx8638
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 {\f1 page(start)}\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 \u272?i qua t\u7889?i \u273?a start - 1 node \u273?\u7875? \u273?\u7871?n v\u7883? tr\u237? \u273?\u7847?u trang, sau \u273?\u243? t\u7889?i \u273?a 3 node\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 O(n)\par}
+\cell}
+}
+\intbl\row}
+{
+\trowd \trgaph120
+\cellx2356\cellx5497\cellx8638
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 {\f1 add_last(value)}\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 Kh\u244?ng c\u7847?n duy\u7879?t v\u236? c\u243? tail\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 O(1)\par}
+\cell}
+}
+\intbl\row}
+{
+\trowd \trgaph120
+\cellx2356\cellx5497\cellx8638
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 {\f1 count()}\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 \u272?i qua to\u224?n b\u7897? n node\par}
+\cell}
+{{\pard\intbl \qr \f0 \sa0 \li0 \fi0 O(n)\par}
+\cell}
+}
+\intbl\row}
+{\pard \ql \f0 \sa180 \li0 \fi0 \par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Trong code, {\f1 insert_at} v\u224? {\f1 remove_at} ki\u7875?m tra gi\u7899?i h\u7841?n b\u7857?ng {\f1 count()} tr\u432?\u7899?c khi duy\u7879?t \u273?\u7871?n v\u7883? tr\u237?. V\u236? v\u7853?y t\u7893?ng th\u7901?i gian v\u7851?n l\u224? O(n), k\u7875? c\u7843? khi v\u7883? tr\u237? n\u7857?m \u7903? \u273?\u7847?u danh s\u225?ch.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 So s\u225?nh ch\u232?n \u7903? v\u7883? tr\u237? 1 v\u7899?i list Python\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Danh s\u225?ch li\u234?n k\u7871?t \u273?\u417?n: t\u7841?o node m\u7899?i, cho {\f1 new_node.next} tr\u7887? \u273?\u7871?n head c\u361? r\u7891?i c\u7853?p nh\u7853?t head. Ch\u7881? c\u7847?n thay \u273?\u7893?i m\u7897?t v\u224?i con tr\u7887?, th\u7901?i gian O(1).\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab List Python: {\f1 insert(0, value)} ph\u7843?i d\u7883?ch chuy\u7875?n c\u225?c ph\u7847?n t\u7917? hi\u7879?n c\u243? sang ph\u7843?i \u273?\u7875? t\u7841?o ch\u7895? tr\u7889?ng, th\u7901?i gian O(n).\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 7. C\u225?c b\u7851?y d\u7919? li\u7879?u \u273?\u227? x\u7917? l\u253?\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 1.\tx360\tab {\b Ch\u232?n/h\u7911?y cu\u7889?i:} ch\u232?n cu\u7889?i c\u7853?p nh\u7853?t {\f1 tail}; h\u7911?y cu\u7889?i \u273?\u432?a {\f1 tail} v\u7873? node \u273?\u7913?ng tr\u432?\u7899?c.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 2.\tx360\tab {\b Ch\u232?n/h\u7911?y \u273?\u7847?u:} ch\u232?n \u273?\u7847?u c\u7853?p nh\u7853?t {\f1 head}; h\u7911?y \u273?\u7847?u c\u7853?p nh\u7853?t {\f1 head}; n\u7871?u x\u243?a node duy nh\u7845?t th\u236? c\u7843? head v\u224? tail \u273?\u7873?u l\u224? {\f1 None}.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 3.\tx360\tab {\b Trang cu\u7889?i:} v\u242?ng l\u7863?p ch\u7881? l\u7845?y node khi node hi\u7879?n t\u7841?i kh\u225?c {\f1 None}, n\u234?n trang cu\u7889?i c\u243? th\u7875? ch\u7881? c\u243? 1 ho\u7863?c 2 kh\u225?ch.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 4.\tx360\tab {\b V\u7883? tr\u237? sai:} ph\u226?n bi\u7879?t l\u7895?i kh\u244?ng ph\u7843?i s\u7889? nguy\u234?n v\u224? l\u7895?i ngo\u224?i kho\u7843?ng; gi\u7899?i h\u7841?n l\u7845?y theo s\u7889? kh\u225?ch hi\u7879?n t\u7841?i.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 5.\tx360\tab {\b Nh\u7853?p sai:} chu\u7849?n h\u243?a m\u227? kh\u225?ch, ki\u7875?m tra d\u7841?ng v\u224? m\u227? tr\u249?ng tr\u432?\u7899?c khi ki\u7875?m tra v\u7883? tr\u237?; h\u7911?y danh s\u225?ch r\u7895?ng c\u243? th\u244?ng b\u225?o ri\u234?ng; menu ch\u237?nh v\u224? menu ph\u7909? \u273?\u7873?u x\u7917? l\u253? l\u7921?a ch\u7885?n sai.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 8. C\u225?ch ch\u7841?y v\u224? ki\u7875?m tra\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 M\u7903? Terminal t\u7841?i th\u432? m\u7909?c {\f1 bai-03}, ch\u7841?y:\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \f1 python kiem_tra.py\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Ch\u432?\u417?ng tr\u236?nh ki\u7875?m tra 6 nh\u243?m: {\f1 get}, {\f1 insert_at}, {\f1 remove_at}, nghi\u7879?p v\u7909? \u273?\u7863?t c\u7885?c/ch\u232?n/h\u7911?y/xem trang, kh\u244?ng d\u249?ng list Python trong c\u225?c ph\u432?\u417?ng th\u7913?c v\u224? ch\u7841?y th\u7917? menu t\u7921? \u273?\u7897?ng.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Ch\u7841?y ch\u432?\u417?ng tr\u236?nh:\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \f1 python main.py\par}
+}
